@@ -7,9 +7,9 @@ authors:
     given-names: Ettore
     affiliation: "Japan Agency for Marine-Earth Science and Technology (JAMSTEC)"
 license: MIT
-doi: 10.5281/zenodo.24697026
+doi: 10.5281/zenodo.23941164
 repository-code: "https://github.com/Ettore-Barbieri/crease-fracture-mechanics"
-version: 1.0.1
+version: 1.1.0
 date-released: 2026-12-01
 keywords:
   - crease

@@ -1,4 +1,4 @@
-"""Figure 15 and Table 3 (Section 8): fold energy release rate, finite-sheet theory against the code.
+"""Figure 15 and Table 4 (Section 8): fold energy release rate, finite-sheet theory against the code.
 
 Theory: G_f = -1/2 dU/da in the finite sheet (central difference), and in the infinite plate.
 Code: domain integral on rings around both tips, analytic weight q
@@ -43,7 +43,8 @@ for xi in [1, 10, 100]:
         table[(xi, a)] = (gfa / gia, s.mean() * u / gfa, en / gfa)
     save_columns(f"fsGf_code_xi{xi}.dat", [A_code, m, lo, hi], "a m lo hi")
 
-print("Table 3: a/W | for xi = 1, 10, 100: finite/infinite, code (domain, mean over rings)/finite")
+print("Table 4: a/W | for xi = 1, 10, 100: finite/infinite, code (domain, mean over rings)/finite")
 for a in [0.25, 0.3, 0.35, 0.4]:
     print(f"{a:.2f} " + "  ".join(f"{table[(xi, a)][0]:.3f} {table[(xi, a)][1]:.2f}" for xi in [1, 10, 100]))
-print("Energy route, code/finite, xi = 1:", " ".join(f"{table[(1, a)][2]:.2f}" for a in A_code))
+for xi in [1, 10, 100]:
+    print(f"Energy route, code/finite, xi = {xi}:", " ".join(f"{table[(xi, a)][2]:.2f}" for a in A_code))

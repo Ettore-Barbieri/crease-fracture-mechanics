@@ -25,10 +25,14 @@ The paper treats a crease that ends inside a thin sheet with the tools of fractu
 | Figure 7 and Table 1: fold angle, fold energy release rate | `scripts/rest_angle.py` | under a minute |
 | Table 2: path-independent integral, contour and domain forms | `scripts/checks.py 6 7` | 10–30 minutes |
 | Figures 10 and 12: finite sheet, path to the edges and size effect | `scripts/finite_sheet_path.py` | 30–60 minutes |
+| Section 7.6: the crossing G_f = 0, convergence with Ritz order and step | `scripts/crossing_convergence.py` | about 10 minutes |
 | Figure 11: finite sheet, deflection at four stages | `scripts/finite_sheet_stages.py` | 10–20 minutes |
+| Table 3: how the free edges change G_f (amplification factor) | `scripts/amplification.py` | under a minute |
 | Figures 13 and 14: deflection, theory against the code | `scripts/code_deflection.py` | under a minute |
-| Figure 15 and Table 3: fold energy release rate, theory against the code | `scripts/code_release_rate.py` | about a minute |
-| Table 4: range of the linear theory | `scripts/linear_range.py` | under a minute |
+| Figure 15 and Table 4: fold energy release rate, theory against the code | `scripts/code_release_rate.py` | about a minute |
+| Section 7.6: the code's G_f past the crossing, domain integral and energy route | `scripts/code_crossings.py` | seconds |
+| Section 8.3: membrane, bending and hinge parts of the code's domain integral | `scripts/gd_split_summary.py` | seconds |
+| Table 5: range of the linear theory, with the 0.5° baseline | `scripts/linear_range.py` | under a minute |
 | Appendix D, Table D.6: numerical checks | `scripts/checks.py` | 10–30 minutes |
 
 Figures 1–5, 8 and 9 are diagrams. The sources of Figures 3 and 4 are in `figures/`; the others are drawn in the paper source.
@@ -77,7 +81,7 @@ The nonlinear results of Section 8 come from Curvami, a meshfree code for Kirchh
 
 ## How to cite
 
-Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.24697026](https://doi.org/10.5281/zenodo.24697026), or the file `CITATION.cff`.
+Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.23941164](https://doi.org/10.5281/zenodo.23941164), which always points to the latest version, or the file `CITATION.cff`. Each version also has its own DOI on Zenodo: version 1.0.0 matches the submitted paper, version 1.1.0 the revised paper.
 
 ## Licence
 

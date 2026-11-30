@@ -3,7 +3,8 @@ import subprocess
 import sys
 
 SCRIPTS = ["rest_angle.py", "tip_moment.py", "finite_sheet_path.py", "finite_sheet_stages.py",
-           "code_deflection.py", "code_release_rate.py", "linear_range.py", "checks.py"]
+           "amplification.py", "crossing_convergence.py", "code_deflection.py", "code_release_rate.py",
+           "code_crossings.py", "gd_split_summary.py", "linear_range.py", "checks.py"]
 for s in SCRIPTS:
     print(f"\n===== {s}", flush=True)
     subprocess.run([sys.executable, s], check=True)
