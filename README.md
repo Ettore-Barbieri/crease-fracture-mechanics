@@ -1,6 +1,6 @@
 # Creases in the light of fracture mechanics: code and data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23941165.svg)](https://doi.org/10.5281/zenodo.23941165)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23941164.svg)](https://doi.org/10.5281/zenodo.23941164)
 
 This repository holds the code and data behind the paper
 
