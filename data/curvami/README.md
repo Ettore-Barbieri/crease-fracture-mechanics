@@ -1,7 +1,8 @@
 # Output of the meshfree code (Section 8)
 
 These files are the processed output of the meshfree code Curvami
-(https://github.com/Ettore-Barbieri/Curvami-Official), build `e573443`. Each file starts with comment lines
+(https://github.com/Ettore-Barbieri/Curvami-Official), build `d6ceb41`, released as Curvami v1.0.1
+(DOI: [10.5281/zenodo.24696864](https://doi.org/10.5281/zenodo.24696864)). Each file starts with comment lines
 (`#`) that give the run and its parameters.
 
 ## The runs
@@ -21,3 +22,15 @@ These files are the processed output of the meshfree code Curvami
 | `CB_n80_t0.5_GD_table.csv` | Fold energy release rate per tip from the code: domain integral on rings ρ₁ < ρ < ρ₂ around each tip (`_s`: analytic weight q; `_r`: interpolated weight), and the energy route (`energy`). Figure 15 and Table 3 use `_s`. |
 | `CB_n80_t*_xi*_energy.csv` | Energies at every step: stored energy `Pi` (= U in the paper), bending, membrane and hinge parts (Table 4). |
 | `CB_n80_t*_xi*_a{0.1,0.3,0.5}_theta.csv` | Fold angle at the crease Gauss points (Table 4). |
+
+## Changes in version 1.0.1 of this repository
+
+Version 1.0.0 held the output of Curvami v1.0.0 (build `e573443`). In that build, mesh round-off of order
+1e-12 decided on which side of the crease some nodes on the crease row and at the tips were placed, differently from
+step to step. Curvami v1.0.1 places every such node on the same side. All runs were repeated with v1.0.1, using
+the same inputs; the files here are the new output.
+
+- Fold energy release rate from the domain integral at xi = 100 and a = 0.4 (Table 3): 1.13 times the
+  finite-sheet value, previously 1.53.
+- The domain integral now agrees with the energy route to a few per cent.
+- At xi = 1 the results change by less than 1 %.

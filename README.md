@@ -56,7 +56,9 @@ To rebuild the figure PDFs from `figures/data/` you need a LaTeX installation wi
 ./build_figures.sh pgf_fs_Gf     # one figure
 ```
 
-The data in `figures/data/` and the PDFs in `figures/standalone/` are the ones used in the paper. Running the scripts reproduces them exactly (the images of Figure 6 to within a few pixels).
+The data in `figures/data/` and the PDFs in `figures/standalone/` are the ones used in the revised paper. Running the scripts reproduces them exactly (the images of Figure 6 to within a few pixels).
+
+Version 1.0.1 of this repository replaces the output of the meshfree code with runs of Curvami v1.0.1, which fixes how nodes on the crease are assigned to a side. This changes Figures 13–15 and Tables 3 and 4 (see `data/curvami/README.md`). Version 1.0.0 matches the submitted paper.
 
 ## Conventions
 
@@ -71,7 +73,7 @@ These follow the paper.
 
 ## The meshfree code
 
-The nonlinear results of Section 8 come from Curvami, a meshfree code for Kirchhoff–Love plates and shells with creases. Curvami is a separate repository: https://github.com/Ettore-Barbieri/Curvami-Official (DOI: [10.5281/zenodo.23941187](https://doi.org/10.5281/zenodo.23941187)).
+The nonlinear results of Section 8 come from Curvami, a meshfree code for Kirchhoff–Love plates and shells with creases. Curvami is a separate repository: https://github.com/Ettore-Barbieri/Curvami-Official. The results here come from version 1.0.1 (DOI: [10.5281/zenodo.24696864](https://doi.org/10.5281/zenodo.24696864)).
 
 ## How to cite
 

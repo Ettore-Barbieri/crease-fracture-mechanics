@@ -1,4 +1,4 @@
-# binary=e573443, xi=1, a=0.3, theta0_star_rad=0.174532925199, h=0.005, D=1.0989010989, K_t=1.0989010989, E=9.6e+07, nu=0.3, mesh=n80 on [-1,1]^2 (element 0.025), supports: (-1, -1): u = 0, v = 0, w = 0; (1, -1): v = 0, w = 0; (-1, 1): w = 0; source CB_n80_t10_xi1.h5 step 12, crease Gauss points with |x| < a; theta = solver fold angle in rad, positive like theta0*
+# binary=d6ceb41, xi=1, a=0.3, theta0_star_rad=0.174532925199, h=0.005, D=1.0989010989, K_t=1.0989010989, E=9.6e+07, nu=0.3, mesh=n80 on [-1,1]^2 (element 0.025), supports: (-1, -1): u = 0, v = 0, w = 0; (1, -1): v = 0, w = 0; (-1, 1): w = 0; source CB_n80_t10_xi1.h5 step 12, crease Gauss points with |x| < a; theta = solver fold angle in rad, positive like theta0*
 x,theta
 -2.875000000006e-01,1.566607499791e-02
 -2.625000000007e-01,2.894911910451e-02
@@ -8,7 +8,7 @@ x,theta
 -1.625000000009e-01,4.533088718365e-02
 -1.375000000010e-01,4.698362555964e-02
 -1.125000000011e-01,4.756535941225e-02
--8.750000000114e-02,4.883660128611e-02
+-8.750000000114e-02,4.883660128612e-02
 -6.250000000121e-02,4.961885834113e-02
 -3.750000000128e-02,4.977205480293e-02
 -1.250000000135e-02,5.020498420296e-02
