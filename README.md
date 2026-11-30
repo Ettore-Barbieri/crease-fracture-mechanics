@@ -77,7 +77,7 @@ The nonlinear results of Section 8 come from Curvami, a meshfree code for Kirchh
 
 ## How to cite
 
-Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.23941165](https://doi.org/10.5281/zenodo.23941165), or the file `CITATION.cff`.
+Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.24697026](https://doi.org/10.5281/zenodo.24697026), or the file `CITATION.cff`.
 
 ## Licence
 
