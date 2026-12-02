@@ -27,7 +27,7 @@ The paper treats a crease that ends inside a thin sheet with the tools of fractu
 | Figures 10 and 12: finite sheet, path to the edges and size effect | `scripts/finite_sheet_path.py` | 30–60 minutes |
 | Section 7.6: the crossing G_f = 0, convergence with Ritz order and step | `scripts/crossing_convergence.py` | about 10 minutes |
 | Figure 11: finite sheet, deflection at four stages | `scripts/finite_sheet_stages.py` | 10–20 minutes |
-| Table 3: how the free edges change G_f (amplification factor) | `scripts/amplification.py` | under a minute |
+| Table 3: how the free edges change K_M, P and G_f (amplification factor); also the values at xi = 300 and 1000 quoted in Section 7.7 | `scripts/amplification.py` | about 5 minutes |
 | Figures 13 and 14: deflection, theory against the code | `scripts/code_deflection.py` | under a minute |
 | Figure 15 and Table 4: fold energy release rate, theory against the code | `scripts/code_release_rate.py` | about a minute |
 | Section 7.6: the code's G_f past the crossing, domain integral and energy route | `scripts/code_crossings.py` | seconds |
@@ -64,6 +64,8 @@ The data in `figures/data/` and the PDFs in `figures/standalone/` are the ones u
 
 Version 1.0.1 of this repository replaces the output of the meshfree code with runs of Curvami v1.0.1, which fixes how nodes on the crease are assigned to a side. This changes Figures 13–15 and Tables 3 and 4 (see `data/curvami/README.md`). Version 1.0.0 matches the submitted paper.
 
+Version 1.1.1 computes K_M directly from the Glauert coefficients in `scripts/amplification.py` (Table 3) and adds check 10 to `scripts/checks.py` (K_M against Eq. 22 in the finite sheet). It also raises the default number of quadrature points in `FiniteSheet.solve` to max(400, 2N): with fewer, the high Glauert modes alias and the sum for K_M does not converge. The stored energy is not affected, and no published number changes.
+
 ## Conventions
 
 These follow the paper.
@@ -81,7 +83,7 @@ The nonlinear results of Section 8 come from Curvami, a meshfree code for Kirchh
 
 ## How to cite
 
-Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.23941164](https://doi.org/10.5281/zenodo.23941164), which always points to the latest version, or the file `CITATION.cff`. Each version also has its own DOI on Zenodo: version 1.0.0 matches the submitted paper, version 1.1.0 the revised paper.
+Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.23941164](https://doi.org/10.5281/zenodo.23941164), which always points to the latest version, or the file `CITATION.cff`. Each version also has its own DOI on Zenodo: version 1.0.0 matches the submitted paper, version 1.1.1 the revised paper.
 
 ## Licence
 

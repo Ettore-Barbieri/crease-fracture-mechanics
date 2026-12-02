@@ -293,8 +293,23 @@ def check9():
             print(f"   xi = {xi}, a = {aa}: direct {Uh + Up:.8e}, Eq. (Pirest) {short:.8e}")
 
 
-CHECKS = [check1, check2, check3, check4, check5, check6, check7, check8, check9]
+# ---------------------------------------------------------------- 10: finite sheet, K_M direct against Eq. (22)
+def check10():
+    print("10. Finite sheet, a = 0.4W: P = K_M^2/(k Lam th^2) from the Glauert sum (N = 3200, 2N quadrature")
+    print("    points) against P = 1 + G_f/(k th^2/2), G_f = -1/2 dU/da (Eq. 22)")
+    fs = FiniteSheet(D=1.0, nu=nu, P=20, nb=61, nedge=240, ntau=200)
+    th, aa = 1.0, 0.4
+    for xi in [1, 10, 100]:
+        k = xi * 1.0
+        n, A = fs.solve(aa, k, th, N=3200, ntau=6400)
+        P_dir = moment_intensity(aa, n, A, 1.0, nu) ** 2 / (k * line_stiffness(1.0, nu) * th ** 2)
+        U = lambda x: fs.energy(x, k, th, N=800)[0]
+        P_e = 1 - 0.5 * (U(aa + 1e-3) - U(aa - 1e-3)) / 2e-3 / (0.5 * k * th ** 2)
+        print(f"   xi = {xi}: direct {P_dir:.8f}, Eq. (22) {P_e:.8f}")
+
+
+CHECKS = [check1, check2, check3, check4, check5, check6, check7, check8, check9, check10]
 if __name__ == "__main__":
-    pick = [int(s) for s in sys.argv[1:]] or range(1, 10)
+    pick = [int(s) for s in sys.argv[1:]] or range(1, 11)
     for i in pick:
         CHECKS[i - 1]()

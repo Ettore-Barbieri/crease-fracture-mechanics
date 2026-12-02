@@ -79,7 +79,11 @@ class FiniteSheet:
         Mxy=-D*(1-nu)*d[(1,1)]
         F-= -(dv['v']*(Xc*Yc/W**2)[:,None]).T@(2*Mxy)
         return F
-    def solve(self,a,k,theta_r,N=400,ntau=400):
+    def solve(self,a,k,theta_r,N=400,ntau=None):
+        # ntau: Gauss points for projecting the edge moment onto the N Glauert modes. It must be at
+        # least 2N, or the high modes alias and the Glauert sum for K_M does not converge (A_1, and
+        # so the stored energy U, is not affected). Default: max(400, 2N).
+        if ntau is None: ntau=max(400,2*N)
         D,nu=self.D,self.nu; Lam=line_stiffness(D,nu)
         n=np.arange(1,N+1)
         # Glauert matrix (as in the module) and RHS
