@@ -34,14 +34,14 @@ Version 1.0.0 held the output of Curvami v1.0.0 (build `e573443`). In that build
 step to step. Curvami v1.0.1 places every such node on the same side. All runs were repeated with v1.0.1, using
 the same inputs; the files here are the new output.
 
-- Fold energy release rate from the domain integral at xi = 100 and a = 0.4 (Table 4 of the revised paper): 1.13 times the
+- Fold energy release rate from the domain integral at xi = 100 and a = 0.4 (Table 4 of the published paper): 1.13 times the
   finite-sheet value, previously 1.53.
 - The domain integral now agrees with the energy route to a few per cent.
 - At xi = 1 the results change by less than 1 %.
 
 ## Changes in version 1.1.0 of this repository
 
-Version 1.1.0 matches the revised paper. It adds the runs and scripts behind the new results of the revision:
+Version 1.1.0 holds the data of the published paper. It adds the runs and scripts behind the new results of the revision:
 the 0.5° baseline of Table 5, the extended runs past the crossing, the 120 × 120 run at xi = 100, the split of
 the domain integral, and the scripts `amplification.py` (Table 3), `crossing_convergence.py`, `code_crossings.py`
-and `gd_split_summary.py`. The data of version 1.0.1 are unchanged. Table numbers here refer to the revised paper.
+and `gd_split_summary.py`. The data of version 1.0.1 are unchanged. Table numbers here refer to the published paper.

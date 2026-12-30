@@ -4,7 +4,7 @@
 
 This repository holds the code and data behind the paper
 
-> E. Barbieri, *Creases in the light of fracture mechanics*, submitted (2026).
+> E. Barbieri, *Creases in the light of fracture mechanics*, Journal of the Mechanics and Physics of Solids 220 (2027) 106979. https://doi.org/10.1016/j.jmps.2026.106979
 
 The paper treats a crease that ends inside a thin sheet with the tools of fracture mechanics. The crease is an elastic hinge with a rest angle, in a linear Kirchhoff plate. The code here computes the analytical solutions of the paper, compares them with a nonlinear meshfree code, and rebuilds every figure and table that contains computed results.
 
@@ -60,9 +60,9 @@ To rebuild the figure PDFs from `figures/data/` you need a LaTeX installation wi
 ./build_figures.sh pgf_fs_Gf     # one figure
 ```
 
-The data in `figures/data/` and the PDFs in `figures/standalone/` are the ones used in the revised paper. Running the scripts reproduces them exactly (the images of Figure 6 to within a few pixels).
+The data in `figures/data/` and the PDFs in `figures/standalone/` are the ones used in the published paper. Running the scripts reproduces them exactly (the images of Figure 6 to within a few pixels).
 
-Version 1.0.1 of this repository replaces the output of the meshfree code with runs of Curvami v1.0.1, which fixes how nodes on the crease are assigned to a side. This changes Figures 13–15 and Tables 3 and 4 (see `data/curvami/README.md`). Version 1.0.0 matches the submitted paper.
+Version 1.0.1 of this repository replaces the output of the meshfree code with runs of Curvami v1.0.1, which fixes how nodes on the crease are assigned to a side. This changes Figures 13–15 and Tables 3 and 4 of the submitted paper (Tables 4 and 5 of the published one; see `data/curvami/README.md`). Version 1.0.0 matches the submitted paper.
 
 Version 1.1.1 computes K_M directly from the Glauert coefficients in `scripts/amplification.py` (Table 3) and adds check 10 to `scripts/checks.py` (K_M against Eq. 22 in the finite sheet). It also raises the default number of quadrature points in `FiniteSheet.solve` to max(400, 2N): with fewer, the high Glauert modes alias and the sum for K_M does not converge. The stored energy is not affected, and no published number changes.
 
@@ -83,7 +83,11 @@ The nonlinear results of Section 8 come from Curvami, a meshfree code for Kirchh
 
 ## How to cite
 
-Please cite the paper. To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.23941164](https://doi.org/10.5281/zenodo.23941164), which always points to the latest version, or the file `CITATION.cff`. Each version also has its own DOI on Zenodo: version 1.0.0 matches the submitted paper, version 1.1.1 the revised paper.
+Please cite the paper:
+
+> E. Barbieri, *Creases in the light of fracture mechanics*, Journal of the Mechanics and Physics of Solids 220 (2027) 106979. https://doi.org/10.1016/j.jmps.2026.106979
+
+To cite this code and data, use the Zenodo DOI of this repository, [10.5281/zenodo.23941164](https://doi.org/10.5281/zenodo.23941164), which always points to the latest version, or the file `CITATION.cff`. Each version also has its own DOI on Zenodo: version 1.0.0 matches the submitted paper, version 1.1.1 ([10.5281/zenodo.24736002](https://doi.org/10.5281/zenodo.24736002)) the published paper.
 
 ## Licence
 
